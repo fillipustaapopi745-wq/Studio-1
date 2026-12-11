@@ -1,0 +1,6 @@
+{
+  "name": "PRISM FX",
+  "description": "Professional video effects and filter studio with real-time camera overlays, trending TikTok templates, and bulk export.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
